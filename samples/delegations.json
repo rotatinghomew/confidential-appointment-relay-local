@@ -1,0 +1,4 @@
+[
+  {"id":"DE-1","holder":"F-18","delegate":"A-1","purpose":"appointment","channel":"IN-8","generation":1,"valid":[1,13]},
+  {"id":"DE-2","holder":"F-40","delegate":"A-7","purpose":"appointment","channel":"IN-8","generation":2,"valid":[11,22]}
+]

@@ -1,0 +1,7 @@
+[
+  {"channel":"IN-1","generation":1,"owner":"F-18","access":"private","confirmedAt":0},
+  {"channel":"IN-1","generation":2,"owner":"F-51","access":"shared","confirmedAt":7},
+  {"channel":"IN-8","generation":1,"owner":"A-1","access":"shared","confirmedAt":0},
+  {"channel":"IN-8","generation":2,"owner":"A-7","access":"shared","confirmedAt":10},
+  {"channel":"IN-5","generation":1,"owner":"F-40","access":"private","confirmedAt":0}
+]
